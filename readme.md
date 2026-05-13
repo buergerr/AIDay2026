@@ -132,7 +132,7 @@ If it works — ship it. If not — repeat from step 4.
 ```
 /
 ├── readme.md                       ← you are here
-├── Vibe_Coding_PoC_Handout.docx    ← Handout
+├── Vibe_Coding_PoC_Handout.pdf     ← Handout
 ├── PRD_1.md                        ← Smart Search Query Rewriter
 ├── PRD_2.md                        ← Search Quality Visualizer
 ├── PRD_3.md                        ← Dynamic Facet Generator
